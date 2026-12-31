@@ -1,0 +1,67 @@
+# PolyWhaleRadar
+
+> PolyWhaleRadar is a 100% read-only Polymarket whale and smart-money analytics service delivered on Telegram. It uses public market data from Polymarket Data API v2. It never connects to a user's Polymarket account, never asks for private keys or seed phrases, never holds funds, and never executes or auto-copies trades.
+
+Base URL: https://polywhaleradar.com/
+
+PolyWhaleRadar is an independent service and is not affiliated with, endorsed by, or sponsored by Polymarket or Telegram. Alerts and pages report public market activity for informational purposes only. Read-only public market data. Not financial advice. Past performance does not predict future results.
+
+## Official links
+
+- Website: https://polywhaleradar.com/
+- Telegram bot: https://t.me/PolyWhaleRadarHQBot (`@PolyWhaleRadarHQBot`)
+- Free public channel: https://t.me/PolyWhaleRadarAlerts (`@PolyWhaleRadarAlerts`) — 4-minute delayed $25K+ Polymarket whale alerts
+
+## Verified features
+
+- Real-time whale and smart-money trade alerts on Pro
+- Custom USD alert threshold; default $10,000
+- Public wallet watching with optional labels
+- Automatically refreshed Top 25 Monthly Smart Money Leaderboard via `/top`
+- Pause and resume alerts
+- English and Chinese (`/lang`); the bot starts in English
+- USDT payments on TRON (TRC20); no KYC; no automatic renewal
+- Instant on-chain auto-activation after Pro payment confirmation
+- No separate dashboard and no wallet connection required
+
+## Telegram commands
+
+- `/start`: Open the bot and create a free account
+- `/top`: Show the Top 25 Monthly Smart Money Leaderboard
+- `/watch 0xAddress Label`: Follow a public wallet; the label is optional
+- `/unwatch`: Remove a watched wallet
+- `/list`: Review the current watchlist
+- `/threshold`: Set the minimum USD trade size for alerts; default $10,000
+- `/pause`: Pause notifications
+- `/resume`: Resume notifications
+- `/lang`: Switch between English and Chinese
+- `/upgrade`: Choose a Pro plan and receive a TRC20 USDT invoice
+- `/verify <txid>`: Recheck a payment if Pro activation is delayed
+
+## Pricing
+
+- Free: $0 forever. Includes 1 custom watched wallet, the `/top` Top 25 leaderboard, and instant Telegram setup.
+- Pro Monthly: $9.90 USDT (TRC20) for 30 days. Includes up to 30 watched wallets, real-time whale and smart-money alerts, a custom USD alert threshold, and instant on-chain auto-activation.
+- Pro Quarterly: $24.90 USDT (TRC20) for 90 days. Same Pro features, about 16% savings versus three monthly payments.
+
+Pay only the exact invoice amount on the TRON (TRC20) network. The invoice adds a small unique decimal amount to identify the payment. Each Pro payment covers 30 or 90 days and does not renew automatically.
+
+## Compliance boundaries
+
+- 100% read-only public market data analytics
+- Never connects to a user's Polymarket account
+- Never asks for private keys or seed phrases
+- Never holds or manages funds
+- No trade execution and no automatic copying of trades
+- No KYC
+- Informational analytics only; not financial or investment advice
+
+## Key pages
+
+- [Home](https://polywhaleradar.com/): Product overview, features, pricing, security boundaries, and FAQ
+- [Polymarket whale tracker](https://polywhaleradar.com/polymarket-whale-tracker/): How real-time whale tracking works, default $10,000 threshold, public wallet watching, free delayed channel, and the Telegram bot
+- [Polymarket Telegram alert bot](https://polywhaleradar.com/polymarket-telegram-alert-bot/): Telegram-native workflow, commands, Free vs Pro plans, and why no dashboard or wallet connection is required
+- [Polymarket smart money leaderboard](https://polywhaleradar.com/polymarket-smart-money-leaderboard/): How to use the Top 25 Monthly Smart Money Leaderboard and filter signal from noise
+- [How to track Polymarket whales](https://polywhaleradar.com/guides/how-to-track-polymarket-whales/): Step-by-step guide to public wallet addresses, thresholds, buy/sell side, implied odds, and copy-trading risk
+- [Polymarket whale tracker comparison](https://polywhaleradar.com/compare/polymarket-whale-trackers/): Objective comparison of Polymarket's native activity views, web dashboards, and Telegram alert bots, including PolyWhaleRadar
+- [Sitemap](https://polywhaleradar.com/sitemap.xml): Canonical URLs for the homepage and guide pages

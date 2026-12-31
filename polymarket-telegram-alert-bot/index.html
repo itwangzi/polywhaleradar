@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Polymarket Telegram Alert Bot — Wallet Tracker Commands | PolyWhaleRadar</title>
+<meta name="description" content="Use the PolyWhaleRadar Polymarket Telegram alert bot to track public wallets, set thresholds, and manage alerts. Free and Pro plans. No dashboard or wallet connection.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#070c11">
+<link rel="canonical" href="https://polywhaleradar.com/polymarket-telegram-alert-bot/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="describedby" href="https://polywhaleradar.com/llms.txt">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PolyWhaleRadar">
+<meta property="og:title" content="Polymarket Telegram Alert Bot and Wallet Tracker">
+<meta property="og:description" content="Follow the Telegram-native workflow: /start, /top, /watch, /threshold, /pause, /resume, /lang, and /upgrade. Free vs Pro plans explained.">
+<meta property="og:url" content="https://polywhaleradar.com/polymarket-telegram-alert-bot/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Polymarket Telegram Alert Bot | PolyWhaleRadar">
+<meta name="twitter:description" content="Track Polymarket wallets in Telegram with /start, /top, /watch, and /threshold. No separate dashboard required.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://polywhaleradar.com/polymarket-telegram-alert-bot/#webpage","url":"https://polywhaleradar.com/polymarket-telegram-alert-bot/","name":"A Polymarket wallet tracker that lives in Telegram.","headline":"A Polymarket wallet tracker that lives in Telegram.","description":"Use the PolyWhaleRadar Polymarket Telegram alert bot to track public wallets, set thresholds, and manage alerts. Free and Pro plans. No dashboard or wallet connection.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"PolyWhaleRadar","url":"https://polywhaleradar.com/"},"publisher":{"@type":"Organization","name":"PolyWhaleRadar","url":"https://polywhaleradar.com/","logo":"https://polywhaleradar.com/favicon.svg"},"datePublished":"2026-12-31","dateModified":"2026-12-31"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://polywhaleradar.com/"},{"@type":"ListItem","position":2,"name":"Telegram alert bot","item":"https://polywhaleradar.com/polymarket-telegram-alert-bot/"}]},{"@type":"FAQPage","@id":"https://polywhaleradar.com/polymarket-telegram-alert-bot/#faq","url":"https://polywhaleradar.com/polymarket-telegram-alert-bot/#faq","mainEntity":[{"@type":"Question","name":"How do I start the Polymarket Telegram bot?","acceptedAnswer":{"@type":"Answer","text":"Open @PolyWhaleRadarHQBot and send /start. Your free account is ready immediately."}},{"@type":"Question","name":"Which commands does the bot support?","acceptedAnswer":{"@type":"Answer","text":"The bot supports /start, /top, /watch, /unwatch, /list, /threshold, /pause, /resume, /lang, /upgrade, and /verify."}},{"@type":"Question","name":"What is the difference between Free and Pro?","acceptedAnswer":{"@type":"Answer","text":"Free is $0 forever and includes 1 custom watched wallet plus /top. Pro Monthly is $9.90 USDT for 30 days and Pro Quarterly is $24.90 USDT for 90 days. Pro adds up to 30 watched wallets, real-time whale and smart-money alerts, and a custom USD alert threshold."}},{"@type":"Question","name":"Do I need a dashboard or wallet connection?","acceptedAnswer":{"@type":"Answer","text":"No. Everything happens in Telegram. PolyWhaleRadar never connects to your Polymarket account and never asks for private keys or seed phrases."}}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<nav class="wrap nav" aria-label="Main navigation">
+<a class="brand" href="/" aria-label="PolyWhaleRadar home"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0c1c20"/><circle cx="32" cy="32" r="20" fill="none" stroke="#22d3ee" stroke-opacity=".45" stroke-width="2.5"/><circle cx="32" cy="32" r="11" fill="none" stroke="#34d399" stroke-width="2.5"/><path d="M32 32 47 17" stroke="#6ee7b7" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="#6ee7b7"/><circle cx="20" cy="41" r="3" fill="#22d3ee"/></svg><div>PolyWhale<span>Radar</span></div></a>
+<div class="navlinks compact"><a href="/">Home</a><a href="/polymarket-whale-tracker/">Whale tracker</a><a href="/polymarket-telegram-alert-bot/">Telegram bot</a><a href="/polymarket-smart-money-leaderboard/">Leaderboard</a><a href="/guides/how-to-track-polymarket-whales/">Guide</a><a href="/compare/polymarket-whale-trackers/">Compare</a></div>
+<details class="nav-menu"><summary>Menu</summary><div class="nav-menu-panel"><a href="/">Home</a><a href="/polymarket-whale-tracker/">Whale tracker</a><a href="/polymarket-telegram-alert-bot/">Telegram bot</a><a href="/polymarket-smart-money-leaderboard/">Leaderboard</a><a href="/guides/how-to-track-polymarket-whales/">Guide</a><a href="/compare/polymarket-whale-trackers/">Compare</a></div></details>
+<a class="btn primary small" href="https://t.me/PolyWhaleRadarHQBot" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.8 3.2a1.3 1.3 0 0 0-1.4-.6L2.7 9.5c-1.3.5-1.3 2.3.1 2.7l4.6 1.4 1.8 5.6c.3 1 1.6 1.2 2.3.5l2.7-2.6 4.4 3.3c1 .7 2.3.2 2.5-1L22 4.3c0-.4-.1-.8-.2-1.1ZM8.4 12.8l9.8-6.3-7.5 8-.3 3.3-1-3  -1-2Z"/></svg>Open Telegram</a>
+</nav>
+</header>
+<main id="main">
+<div class="page-hero">
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>Telegram alert bot</span></nav>
+<div class="eyebrow pill"><span class="dot"></span>Polymarket Telegram alert bot</div>
+<h1>A Polymarket wallet tracker that lives in Telegram.</h1>
+<p class="lead">PolyWhaleRadar is a Polymarket Telegram alert bot for whale trades and public wallet watching. Setup, commands, payments, and alerts all happen in Telegram. There is no separate dashboard and no wallet connection.</p>
+<div class="actions"><a class="btn primary" href="https://t.me/PolyWhaleRadarHQBot" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.8 3.2a1.3 1.3 0 0 0-1.4-.6L2.7 9.5c-1.3.5-1.3 2.3.1 2.7l4.6 1.4 1.8 5.6c.3 1 1.6 1.2 2.3.5l2.7-2.6 4.4 3.3c1 .7 2.3.2 2.5-1L22 4.3c0-.4-.1-.8-.2-1.1ZM8.4 12.8l9.8-6.3-7.5 8-.3 3.3-1-3  -1-2Z"/></svg>Start free on Telegram</a><a class="btn secondary" href="https://t.me/PolyWhaleRadarAlerts" target="_blank" rel="noopener noreferrer">Free public channel</a></div>
+</div>
+</div>
+<section class="section" style="padding-top:24px"><div class="wrap article">
+<p class="disclaimer-banner"><strong>Read-only public market data. Not financial advice.</strong> PolyWhaleRadar never connects to your Polymarket account, never asks for private keys or seed phrases, and never holds funds.</p>
+
+<h2>Why a Telegram-native workflow</h2>
+<p>Many Polymarket tools ask you to open a website, create an account, or connect a wallet. PolyWhaleRadar keeps the workflow inside Telegram. You send commands, receive alerts, and upgrade in the same chat. That is useful if you already follow markets from your phone and do not want another dashboard to maintain.</p>
+<p>The bot is a <strong>Polymarket wallet tracker Telegram</strong> tool in the practical sense: you add public addresses, review your list, and get notified when watched wallets or large trades match your settings. It remains read-only.</p>
+
+<h2>Exact setup workflow</h2>
+<ol>
+<li>Open <a href="https://t.me/PolyWhaleRadarHQBot" target="_blank" rel="noopener noreferrer">@PolyWhaleRadarHQBot</a>.</li>
+<li>Send <code>/start</code>. The bot starts in English.</li>
+<li>Send <code>/top</code> to browse the Top 25 Monthly Smart Money Leaderboard.</li>
+<li>Send <code>/watch 0xAddress Label</code> to follow a public wallet. The label is optional.</li>
+<li>Send <code>/list</code> to review watched wallets, or <code>/unwatch</code> to remove one.</li>
+<li>If you upgrade, send <code>/threshold</code> to choose the minimum trade size that should alert you.</li>
+</ol>
+
+<h2>Commands</h2>
+<div class="cmd-list">
+<div class="cmd-row"><code>/start</code><p>Open the bot and create your free account.</p></div>
+<div class="cmd-row"><code>/top</code><p>Show the automatically refreshed Top 25 Monthly Smart Money Leaderboard.</p></div>
+<div class="cmd-row"><code>/watch 0xAddress Label</code><p>Follow a public wallet. The label helps you recognize it later.</p></div>
+<div class="cmd-row"><code>/unwatch</code><p>Remove a wallet from your watchlist.</p></div>
+<div class="cmd-row"><code>/list</code><p>Review the wallets you currently follow.</p></div>
+<div class="cmd-row"><code>/threshold</code><p>Set the minimum USD trade size for alerts. The default is $10,000.</p></div>
+<div class="cmd-row"><code>/pause</code><p>Pause notifications without deleting your settings.</p></div>
+<div class="cmd-row"><code>/resume</code><p>Turn notifications back on.</p></div>
+<div class="cmd-row"><code>/lang</code><p>Switch between English and Chinese.</p></div>
+<div class="cmd-row"><code>/upgrade</code><p>Choose Pro Monthly or Pro Quarterly and receive a TRC20 USDT invoice.</p></div>
+<div class="cmd-row"><code>/verify &lt;txid&gt;</code><p>Ask the bot to recheck a payment if Pro activation is delayed.</p></div>
+</div>
+
+<h2>Free vs Pro plans</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Plan</th><th>Price</th><th>Included</th></tr></thead>
+<tbody>
+<tr><td>Free</td><td>$0 forever</td><td>1 custom watched wallet, <code>/top</code> Top 25 leaderboard, instant Telegram setup.</td></tr>
+<tr><td>Pro Monthly</td><td>$9.90 USDT, TRC20 / 30 days</td><td>Up to 30 watched wallets, real-time whale and smart-money alerts, custom USD alert threshold, instant on-chain auto-activation.</td></tr>
+<tr><td>Pro Quarterly</td><td>$24.90 USDT, TRC20 / 90 days</td><td>Same Pro features for 90 days, about 16% savings versus three monthly payments.</td></tr>
+</tbody>
+</table></div>
+<p>To subscribe, send <code>/upgrade</code>. Pay the exact invoice amount on TRON (TRC20) only. The invoice adds a small unique decimal amount so the payment can be identified. There is no KYC and no automatic renewal. If activation is delayed, send <code>/verify &lt;txid&gt;</code>.</p>
+<p>You can also follow 4-minute delayed $25K+ alerts on the free public channel <a href="https://t.me/PolyWhaleRadarAlerts" target="_blank" rel="noopener noreferrer">@PolyWhaleRadarAlerts</a>.</p>
+
+<h2>No dashboard and no wallet connection</h2>
+<ul>
+<li>No separate web dashboard is required.</li>
+<li>The bot never connects to your Polymarket account.</li>
+<li>It never asks for private keys or seed phrases.</li>
+<li>It never holds funds and never executes or auto-copies trades.</li>
+<li>You only provide public wallet addresses when you want to watch a trader.</li>
+</ul>
+<p>Read more about whale tracking on the <a href="/polymarket-whale-tracker/">Polymarket whale tracker</a> page, or compare this Telegram workflow with other approaches on the <a href="/compare/polymarket-whale-trackers/">whale tracker comparison</a>.</p>
+
+<section class="page-faq" id="faq">
+<div class="heading" style="margin-left:0;text-align:left"><div class="eyebrow">FAQ</div><h2>Questions, answered</h2></div>
+<div class="faq-list">
+<div class="faq-item"><h3><button class="faq-q" id="tb-q-0" aria-expanded="true" aria-controls="tb-a-0">How do I start the Polymarket Telegram bot?</button></h3><div class="faq-panel" id="tb-a-0" role="region" aria-labelledby="tb-q-0">Open @PolyWhaleRadarHQBot and send /start. Your free account is ready immediately.</div></div>
+<div class="faq-item"><h3><button class="faq-q" id="tb-q-1" aria-expanded="false" aria-controls="tb-a-1">Which commands does the bot support?</button></h3><div class="faq-panel" id="tb-a-1" role="region" aria-labelledby="tb-q-1" hidden>The bot supports /start, /top, /watch, /unwatch, /list, /threshold, /pause, /resume, /lang, /upgrade, and /verify.</div></div>
+<div class="faq-item"><h3><button class="faq-q" id="tb-q-2" aria-expanded="false" aria-controls="tb-a-2">What is the difference between Free and Pro?</button></h3><div class="faq-panel" id="tb-a-2" role="region" aria-labelledby="tb-q-2" hidden>Free is $0 forever and includes 1 custom watched wallet plus /top. Pro Monthly is $9.90 USDT for 30 days and Pro Quarterly is $24.90 USDT for 90 days. Pro adds up to 30 watched wallets, real-time whale and smart-money alerts, and a custom USD alert threshold.</div></div>
+<div class="faq-item"><h3><button class="faq-q" id="tb-q-3" aria-expanded="false" aria-controls="tb-a-3">Do I need a dashboard or wallet connection?</button></h3><div class="faq-panel" id="tb-a-3" role="region" aria-labelledby="tb-q-3" hidden>No. Everything happens in Telegram. PolyWhaleRadar never connects to your Polymarket account and never asks for private keys or seed phrases.</div></div>
+</div>
+</section>
+<h2>Related pages</h2>
+<div class="related"><a href="/polymarket-whale-tracker/"><strong>Polymarket whale tracker</strong><span>See how thresholds, Data API v2, and the free channel fit together.</span></a><a href="/polymarket-smart-money-leaderboard/"><strong>Smart money leaderboard</strong><span>Use /top to find public wallets before you watch them.</span></a><a href="/guides/how-to-track-polymarket-whales/"><strong>How to track Polymarket whales</strong><span>Learn how to read alerts without blindly copying trades.</span></a><a href="/compare/polymarket-whale-trackers/"><strong>Compare whale trackers</strong><span>Compare Telegram bots with native feeds and web dashboards.</span></a></div>
+</div></section>
+<div class="wrap"><section class="final page-cta"><h2>Put Polymarket whales on your radar.</h2><p>Start with the free plan, or follow delayed $25K+ alerts on the public channel.</p><a class="btn primary" href="https://t.me/PolyWhaleRadarHQBot" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.8 3.2a1.3 1.3 0 0 0-1.4-.6L2.7 9.5c-1.3.5-1.3 2.3.1 2.7l4.6 1.4 1.8 5.6c.3 1 1.6 1.2 2.3.5l2.7-2.6 4.4 3.3c1 .7 2.3.2 2.5-1L22 4.3c0-.4-.1-.8-.2-1.1ZM8.4 12.8l9.8-6.3-7.5 8-.3 3.3-1-3  -1-2Z"/></svg>Open PolyWhaleRadar on Telegram</a><span class="handle">@PolyWhaleRadarHQBot</span></section></div>
+</main>
+<footer><div class="wrap">
+<div class="footer-top"><a class="brand" href="/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0c1c20"/><circle cx="32" cy="32" r="20" fill="none" stroke="#22d3ee" stroke-opacity=".45" stroke-width="2.5"/><circle cx="32" cy="32" r="11" fill="none" stroke="#34d399" stroke-width="2.5"/><path d="M32 32 47 17" stroke="#6ee7b7" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="#6ee7b7"/><circle cx="20" cy="41" r="3" fill="#22d3ee"/></svg><div>PolyWhale<span>Radar</span></div></a><div class="footer-links"><a href="/">Home</a><a href="/polymarket-whale-tracker/">Whale tracker</a><a href="/polymarket-telegram-alert-bot/">Telegram bot</a><a href="/polymarket-smart-money-leaderboard/">Leaderboard</a><a href="/guides/how-to-track-polymarket-whales/">How to track whales</a><a href="/compare/polymarket-whale-trackers/">Compare trackers</a><a href="https://t.me/PolyWhaleRadarHQBot" target="_blank" rel="noopener noreferrer">Telegram bot ↗</a><a href="https://t.me/PolyWhaleRadarAlerts" target="_blank" rel="noopener noreferrer">Public channel ↗</a></div></div>
+<p><strong>Disclaimer:</strong> PolyWhaleRadar provides informational content and market data analytics only. Nothing on this website or in the bot constitutes financial or investment advice, or a recommendation to buy or sell any asset or market outcome. Prediction markets involve risk, including loss of funds. PolyWhaleRadar is an independent service and is not affiliated with, endorsed by, or sponsored by Polymarket or Telegram. Read-only public market data. Not financial advice.</p>
+<p class="copy">© 2026 PolyWhaleRadar.</p>
+</div></footer>
+<script src="/assets/site.js"></script>
+</body>
+</html>

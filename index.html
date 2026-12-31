@@ -8,7 +8,8 @@
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#070c11">
 <link rel="canonical" href="https://polywhaleradar.com/">
-<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="describedby" href="https://polywhaleradar.com/llms.txt">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PolyWhaleRadar">
 <meta property="og:title" content="PolyWhaleRadar — See Polymarket Whale Moves on Telegram">
@@ -18,215 +19,16 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="PolyWhaleRadar — Polymarket Whale &amp; Smart Money Alerts">
 <meta name="twitter:description" content="Follow Polymarket whales and smart money directly in Telegram. Start with the free plan.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"PolyWhaleRadar","url":"https://polywhaleradar.com/","description":"Real-time Polymarket whale and smart-money alert bot for Telegram, powered by Polymarket Data API v2.","applicationCategory":"FinanceApplication","operatingSystem":"Telegram","inLanguage":["en","zh"],"sameAs":["https://t.me/PolyWhaleRadarHQBot","https://t.me/PolyWhaleRadarAlerts"],"installUrl":"https://t.me/PolyWhaleRadarHQBot","image":"https://polywhaleradar.com/favicon.svg","featureList":["Real-time whale trade alerts","Top 25 Monthly Smart Money Leaderboard","Custom wallet tracking","Customizable USD alert threshold","English and Chinese languages","USDT TRC20 payments"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD","url":"https://t.me/PolyWhaleRadarHQBot"},{"@type":"Offer","name":"Pro Monthly","description":"9.90 USDT (TRC20) for 30 days","price":"9.90","priceCurrency":"USD","url":"https://t.me/PolyWhaleRadarHQBot"},{"@type":"Offer","name":"Pro Quarterly","description":"24.90 USDT (TRC20) for 90 days","price":"24.90","priceCurrency":"USD","url":"https://t.me/PolyWhaleRadarHQBot"}]}</script>
-<style>
-:root{--bg:#070c11;--panel:#0d151c;--line:rgba(255,255,255,.09);--text:#edf4f5;--muted:#9caeb6;--green:#4adea5;--cyan:#43d9e8;color-scheme:dark}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:88px}
-body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-button{font:inherit}
-code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em}
-.wrap{width:min(1160px,calc(100% - 48px));margin-inline:auto}
-a:focus-visible,button:focus-visible{outline:2px solid var(--cyan);outline-offset:4px;border-radius:6px}
-.skip{position:absolute;left:16px;top:-60px;background:#fff;color:#000;padding:8px 14px;z-index:100}
-.skip:focus{top:10px}
-header{position:sticky;top:0;z-index:20;background:rgba(7,12,17,.84);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand{display:inline-flex;align-items:center;gap:11px;font-size:19px;font-weight:750;font-weight:700;letter-spacing:-.6px;white-space:nowrap}
-.brand span{color:var(--green)}
-.logo{width:34px;height:34px;flex:none;border:1px solid rgba(74,222,165,.18);border-radius:9px}
-.navlinks{display:flex;align-items:center;gap:32px;font-size:14px;color:var(--muted)}
-.navlinks a:hover{color:var(--text)}
-.btn{display:inline-flex;justify-content:center;align-items:center;gap:10px;min-height:48px;padding:12px 22px;border-radius:10px;font-size:15px;font-weight:650;font-weight:600;border:1px solid transparent;transition:transform .18s ease,background .18s ease,border-color .18s ease;line-height:1.3;text-align:center}
-.btn:hover{transform:translateY(-1px)}
-.primary{background:linear-gradient(110deg,#5ce0ae,#57dce4);color:#06211d;box-shadow:0 8px 28px rgba(52,211,153,.13)}
-.primary:hover{background:linear-gradient(110deg,#7bedc1,#7ce7ed)}
-.secondary{background:rgba(255,255,255,.035);border-color:rgba(255,255,255,.13);color:var(--text)}
-.secondary:hover{border-color:rgba(74,222,165,.45);background:rgba(255,255,255,.06)}
-.small{min-height:38px;padding:8px 16px;font-size:13px}
-.hero{position:relative;isolation:isolate;padding:88px 0 72px}
-.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 78% 25%,rgba(20,110,110,.22),transparent 48%),radial-gradient(ellipse at 12% 0%,rgba(31,130,91,.12),transparent 45%);}
-.hero:after{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(to bottom,#000,transparent 90%);-webkit-mask-image:linear-gradient(to bottom,#000,transparent 90%)}
-.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:64px;align-items:center}
-.eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--green);font-size:12px;font-weight:650;font-weight:600;letter-spacing:.1em;text-transform:uppercase}
-.pill{padding:6px 12px;border:1px solid rgba(74,222,165,.23);border-radius:100px;background:rgba(74,222,165,.06);letter-spacing:.02em;text-transform:none;font-size:13px}
-.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
-h1,h2,h3,p{margin-top:0}
-h1{font-size:clamp(43px,4.8vw,65px);line-height:1.04;letter-spacing:-.052em;margin:24px 0 24px;font-weight:750;font-weight:750}
-.gradient{background:linear-gradient(100deg,#5ce0ae 10%,#5bdde8 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lead{font-size:18px;line-height:1.7;color:var(--muted);max-width:540px;margin-bottom:32px}
-.actions{display:flex;gap:12px;flex-wrap:wrap}
-.hero-note{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:20px;font-size:13px;color:#a9bac1}
-.hero-note span:before{content:"✓";color:var(--green);margin-right:7px}
-.hero-note a{color:var(--cyan);text-decoration:underline;text-underline-offset:3px}
-.preview-shell{position:relative;padding:18px;border:1px solid rgba(100,220,195,.16);border-radius:24px;background:linear-gradient(145deg,rgba(20,43,47,.65),rgba(11,20,28,.8));box-shadow:0 35px 90px rgba(0,0,0,.4)}
-.preview-shell:before{content:"";position:absolute;width:280px;height:280px;border:1px solid rgba(67,217,232,.13);border-radius:50%;right:-65px;top:-70px;z-index:-1;box-shadow:0 0 0 45px rgba(67,217,232,.025),0 0 0 90px rgba(67,217,232,.015)}
-.chat{margin:0;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#101b25}
-.chat-head{display:flex;align-items:center;gap:12px;padding:17px 20px;background:#14222e;border-bottom:1px solid var(--line)}
-.avatar{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:#193b3c;color:var(--green)}
-.avatar svg{width:24px;height:24px}
-.chat-head strong{display:block;font-size:14px;line-height:1.3}
-.chat-head small{color:var(--muted);font-size:12px}
-.sample-tag{margin-left:auto;border:1px solid rgba(67,217,232,.25);color:var(--cyan);border-radius:6px;padding:3px 8px;font-size:11px;font-weight:600;white-space:nowrap}
-.chat-body{padding:22px 18px;background:radial-gradient(circle at 100% 0,rgba(34,111,124,.16),transparent 55%),#0e1821}
-.bubble{background:#192936;border:1px solid rgba(255,255,255,.05);border-radius:4px 14px 14px 14px;padding:20px}
-.alert-title{font-size:14px;font-weight:700;color:var(--green);margin-bottom:18px;display:flex;justify-content:space-between;gap:8px}
-.market-label,.field-label{font-size:12px;color:#a5b7c1;margin-bottom:5px}
-.market{font-size:19px;line-height:1.35;font-weight:650;font-weight:650;letter-spacing:-.3px;margin-bottom:20px}
-.trade-row{display:grid;grid-template-columns:1.2fr 1fr;gap:12px;padding-bottom:18px;border-bottom:1px solid var(--line)}
-.amount{font-size:30px;font-weight:700;letter-spacing:-1px;line-height:1.3}
-.side{display:inline-block;background:rgba(74,222,165,.12);color:var(--green);border-radius:6px;padding:4px 9px;font-size:14px;font-weight:650}
-.wallet{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:17px 0;border-bottom:1px solid var(--line)}
-.wallet strong{display:block;font-size:14px;font-weight:600}
-.wallet code{color:var(--muted)}
-.wallet-icon{width:34px;height:34px;border-radius:50%;background:rgba(67,217,232,.1);display:grid;place-items:center;color:var(--cyan);flex:none}
-.wallet-icon svg{width:18px;height:18px}
-.wallet-left{display:flex;gap:10px;align-items:center}
-.wallet-badge{font-size:11px;color:var(--cyan);background:rgba(67,217,232,.09);padding:3px 8px;border-radius:5px;white-space:nowrap}
-.market-link{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:17px;padding:10px;background:rgba(67,217,232,.08);color:var(--cyan);border-radius:8px;font-size:13px;font-weight:600}
-.alert-foot{margin:12px 0 0;font-size:11px;color:#9aadb8;text-align:center}
-.commands-strip{display:flex;justify-content:space-between;gap:8px;margin-top:14px}
-.commands-strip span{flex:1;text-align:center;border:1px solid var(--line);border-radius:8px;padding:8px 6px;background:rgba(7,12,17,.45);color:#b6c7ce;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px}
-figcaption{text-align:center;color:#91a4ad;font-size:12px;padding-top:13px}
-.trustbar{border-block:1px solid var(--line);background:rgba(255,255,255,.018)}
-.trustbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:18px;padding-block:22px;color:#b4c3c9;font-size:13px}
-.trustbar div{display:flex;align-items:center;gap:8px}
-.trustbar svg{width:17px;height:17px;color:var(--green)}
-section.section{padding:96px 0}
-.heading{max-width:650px;margin:0 auto 48px;text-align:center}
-h2{font-size:clamp(30px,3.5vw,43px);line-height:1.15;letter-spacing:-.04em;margin:12px 0 16px;font-weight:700}
-.heading p{color:var(--muted);font-size:16px;margin:0}
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.feature{padding:28px;border:1px solid var(--line);border-radius:16px;background:linear-gradient(180deg,#0e171e,#0b1218);transition:border-color .2s ease}
-.feature:hover{border-color:rgba(74,222,165,.32)}
-.feature-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:23px}
-.feature-icon{width:44px;height:44px;border-radius:11px;display:grid;place-items:center;background:rgba(74,222,165,.08);color:var(--green);border:1px solid rgba(74,222,165,.13)}
-.feature:nth-child(even) .feature-icon{color:var(--cyan);background:rgba(67,217,232,.08);border-color:rgba(67,217,232,.13)}
-.feature-icon svg{width:22px;height:22px}
-.tag{font-size:11px;color:#9fb1b9;border:1px solid var(--line);border-radius:100px;padding:2px 9px}
-h3{font-size:19px;letter-spacing:-.025em;line-height:1.35;margin-bottom:12px}
-.feature p{font-size:14px;color:var(--muted);line-height:1.7;margin-bottom:22px}
-.feature{display:flex;flex-direction:column}
-.cmd{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
-.cmd code{font-size:11px;color:#b9ded5;background:rgba(255,255,255,.045);border:1px solid var(--line);padding:3px 7px;border-radius:5px}
-.steps-section{background:#091016;border-block:1px solid var(--line)}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;counter-reset:step}
-.step{padding-top:24px;border-top:1px solid rgba(74,222,165,.3)}
-.num{display:block;font-family:ui-monospace,monospace;color:var(--green);font-size:13px;margin-bottom:20px}
-.step p{color:var(--muted);font-size:15px;margin:0}
-p code,.faq-panel code{color:#c2f1e3;background:rgba(255,255,255,.05);padding:1px 5px;border-radius:4px}
-.pricing{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;align-items:stretch}
-.price-card{position:relative;display:flex;flex-direction:column;padding:30px;border:1px solid var(--line);border-radius:18px;background:var(--panel)}
-.price-card.featured{border-color:rgba(74,222,165,.58);background:linear-gradient(165deg,#102923,#0c171c 65%);box-shadow:0 20px 65px rgba(0,0,0,.25)}
-.plan-head{display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:30px}
-.plan-head h3{margin:0}
-.save{font-size:11px;font-weight:600;color:#06211d;background:var(--green);padding:4px 9px;border-radius:100px;white-space:nowrap}
-.plan-desc{font-size:14px;color:var(--muted);margin:12px 0 26px;min-height:45px}
-.price{font-size:46px;line-height:1.1;letter-spacing:-.05em;font-weight:700;margin-bottom:8px}
-.price span{font-size:15px;letter-spacing:0;font-weight:500;margin-left:3px;color:#c2d1d6}
-.period{font-size:13px;color:var(--muted);margin-bottom:26px}
-.price-card ul{list-style:none;padding:24px 0 28px;margin:0 0 auto;border-top:1px solid var(--line);font-size:14px}
-.price-card li{position:relative;padding-left:25px;margin-bottom:13px;color:#cfdbdf}
-.price-card li:before{content:"✓";position:absolute;left:0;color:var(--green);font-weight:700}
-.price-card .btn{width:100%}
-.pricing-note{text-align:center;color:var(--muted);font-size:13px;margin:24px 0 0}
-.security{padding-top:0}
-.security-box{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:48px;border:1px solid rgba(67,217,232,.16);border-radius:22px;background:radial-gradient(circle at 100% 100%,rgba(34,211,238,.08),transparent 55%),#0b151a}
-.security h2{font-size:34px}
-.security p{color:var(--muted);font-size:15px;margin:0}
-.security-list{display:grid;gap:12px;margin:0;padding:0;list-style:none}
-.security-list li{display:flex;align-items:center;gap:12px;padding:14px 16px;background:rgba(255,255,255,.025);border:1px solid var(--line);border-radius:10px;font-size:14px}
-.security-list svg{width:21px;height:21px;color:var(--green);flex:none}
-.faq{padding-top:0}
-.faq-list{max-width:780px;margin:auto;border-top:1px solid var(--line)}
-.faq-item{border-bottom:1px solid var(--line)}
-.faq-item h3{margin:0;font-size:16px;letter-spacing:0}
-.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:20px;text-align:left;background:none;border:0;color:var(--text);padding:22px 0;cursor:pointer;font-weight:550;font-size:16px}
-.faq-q:after{content:"+";font-size:23px;font-weight:400;color:var(--green);line-height:1;flex:none}
-.faq-q[aria-expanded="true"]:after{content:"−"}
-.faq-panel{padding:0 36px 23px 0;color:var(--muted);font-size:15px;line-height:1.75}
-.faq-panel[hidden]{display:none}
-.faq-panel a{color:var(--cyan);text-decoration:underline;text-underline-offset:3px}
-.final{text-align:center;padding:64px 24px;margin-bottom:80px;border:1px solid rgba(74,222,165,.2);border-radius:24px;background:radial-gradient(ellipse at 50% 0,rgba(52,211,153,.16),transparent 70%),#0c171b}
-.final p{color:var(--muted);margin-bottom:28px}
-.final .handle{display:block;margin-top:15px;font-size:13px;color:var(--muted)}
-footer{border-top:1px solid var(--line);padding:38px 0}
-.footer-top{display:flex;justify-content:space-between;align-items:center;gap:24px;margin-bottom:26px}
-.footer-links{display:flex;gap:24px;flex-wrap:wrap;font-size:13px;color:var(--muted)}
-footer p{font-size:12px;line-height:1.8;color:#8fa2ab;margin:0;max-width:1000px}
-footer .copy{margin-top:14px}
-@media(max-width:960px){
-.navlinks{display:none}
-.hero-grid{grid-template-columns:1fr;gap:48px}
-.hero{padding:60px 0 52px}
-.hero-copy{text-align:center}
-.lead{margin-left:auto;margin-right:auto}
-.actions,.hero-note{justify-content:center}
-.preview-shell{max-width:520px;width:100%;margin:auto}
-.features,.pricing{grid-template-columns:1fr 1fr}
-.pricing{gap:18px}
-.price-card{padding:24px}
-}
-@media(max-width:680px){
-.wrap{width:min(100% - 32px,1160px)}
-.nav{height:64px}
-.brand{font-size:17px;gap:8px}
-.nav .small{padding:7px 11px;font-size:12px}
-.hero{padding-top:44px}
-h1{font-size:43px}
-.lead{font-size:16px}
-.hero .actions{flex-direction:column}
-.hero .btn{width:100%}
-.hero-note{gap:6px 14px;font-size:12px}
-.preview-shell{padding:8px;border-radius:18px}
-.bubble{padding:16px}
-.chat-head{padding:14px;gap:9px}
-.chat-body{padding:14px 10px}
-.trustbar .wrap{display:grid;grid-template-columns:1fr 1fr;gap:14px;font-size:12px}
-section.section{padding:64px 0}
-.features,.pricing,.steps,.security-box{grid-template-columns:1fr}
-.feature{padding:24px}
-.plan-desc{min-height:0}
-.heading{margin-bottom:32px}
-.security,.faq{padding-top:0}
-.security-box{padding:28px 22px;gap:28px}
-.security h2{font-size:30px}
-.final{padding:44px 20px;margin-bottom:56px}
-.footer-top{align-items:flex-start;flex-direction:column}
-.faq-panel{padding-right:0}
-}
-@media(max-width:370px){
-.brand{font-size:15px}
-.logo{width:28px;height:28px}
-.nav .small{display:none}
-.sample-tag{font-size:10px}
-.chat-head small{display:none}
-.wallet-badge{white-space:normal}
-h1{font-size:38px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-
-/* Keep decorative elements from widening mobile layouts */
-html,body{max-width:100%;overflow-x:clip}
-.hero{overflow:hidden}
-.hero-grid>*{min-width:0}
-.side{white-space:nowrap}
-@media(max-width:680px){
-.hero-copy,.preview-shell{width:100%}
-.nav{gap:8px}
-}
-@media(max-width:400px){
-.side{font-size:12px;padding-inline:6px}
-}
-</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://polywhaleradar.com/#organization","name":"PolyWhaleRadar","url":"https://polywhaleradar.com/","logo":"https://polywhaleradar.com/favicon.svg","description":"Independent read-only Polymarket whale and smart-money analytics delivered on Telegram.","sameAs":["https://t.me/PolyWhaleRadarHQBot","https://t.me/PolyWhaleRadarAlerts"]},{"@type":"SoftwareApplication","@id":"https://polywhaleradar.com/#app","name":"PolyWhaleRadar","url":"https://polywhaleradar.com/","description":"Real-time Polymarket whale and smart-money alert bot for Telegram, powered by Polymarket Data API v2.","applicationCategory":"FinanceApplication","operatingSystem":"Telegram","inLanguage":["en","zh"],"publisher":{"@id":"https://polywhaleradar.com/#organization"},"sameAs":["https://t.me/PolyWhaleRadarHQBot","https://t.me/PolyWhaleRadarAlerts"],"installUrl":"https://t.me/PolyWhaleRadarHQBot","image":"https://polywhaleradar.com/favicon.svg","featureList":["Real-time whale trade alerts","Top 25 Monthly Smart Money Leaderboard","Custom wallet tracking","Customizable USD alert threshold","English and Chinese languages","USDT TRC20 payments"],"offers":[{"@type":"Offer","name":"Free","price":"0","priceCurrency":"USD","url":"https://t.me/PolyWhaleRadarHQBot"},{"@type":"Offer","name":"Pro Monthly","description":"9.90 USDT (TRC20) for 30 days","price":"9.90","priceCurrency":"USD","url":"https://t.me/PolyWhaleRadarHQBot"},{"@type":"Offer","name":"Pro Quarterly","description":"24.90 USDT (TRC20) for 90 days","price":"24.90","priceCurrency":"USD","url":"https://t.me/PolyWhaleRadarHQBot"}]},{"@type":"FAQPage","@id":"https://polywhaleradar.com/#faq","url":"https://polywhaleradar.com/#faq","mainEntity":[{"@type":"Question","name":"What is PolyWhaleRadar?","acceptedAnswer":{"@type":"Answer","text":"PolyWhaleRadar is a Telegram bot that tracks Polymarket whale trades and smart-money wallets using Polymarket Data API v2. It delivers trade alerts to Telegram and provides an automatically refreshed Top 25 Monthly Smart Money Leaderboard."}},{"@type":"Question","name":"How do I get started?","acceptedAnswer":{"@type":"Answer","text":"Open @PolyWhaleRadarHQBot in Telegram and send /start. Use /top to view the monthly leaderboard, or /watch 0xAddress Label to follow a public wallet."}},{"@type":"Question","name":"What is included in the Free plan?","acceptedAnswer":{"@type":"Answer","text":"The Free plan is $0 forever. It includes 1 custom watched wallet, the Top 25 leaderboard command (/top), and instant setup in Telegram. Pro adds up to 30 watched wallets, real-time whale and smart-money alerts, and a custom USD alert threshold."}},{"@type":"Question","name":"How do I upgrade and pay?","acceptedAnswer":{"@type":"Answer","text":"Send /upgrade in the bot and choose Pro Monthly ($9.90 USDT for 30 days) or Pro Quarterly ($24.90 USDT for 90 days). Send the exact amount shown in your invoice using the TRON (TRC20) network only. The invoice adds a small unique decimal amount to identify your payment, so make sure the full amount arrives after any transfer fees. Pro activates automatically after on-chain confirmation. If activation is delayed, send /verify <txid>."}},{"@type":"Question","name":"Will my subscription renew automatically?","acceptedAnswer":{"@type":"Answer","text":"No automatic withdrawal is made from your wallet. Each Pro payment covers 30 or 90 days. To continue, send /upgrade and make another payment."}},{"@type":"Question","name":"Do I need to connect my Polymarket account or wallet?","acceptedAnswer":{"@type":"Answer","text":"No. PolyWhaleRadar provides 100% read-only market data analytics. It never connects to your Polymarket account, never asks for private keys or seed phrases, and never holds funds. You only need public wallet addresses to track traders."}},{"@type":"Question","name":"Can I pause alerts or change the language?","acceptedAnswer":{"@type":"Answer","text":"Yes. Use /pause to pause notifications and /resume to turn them back on. Use /lang to switch between English and Chinese."}},{"@type":"Question","name":"Are these alerts trading recommendations?","acceptedAnswer":{"@type":"Answer","text":"No. Alerts report public market activity for informational purposes only. Following another wallet does not guarantee any outcome, and past performance does not predict future results. All trading decisions are your own."}}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header>
 <nav class="wrap nav" aria-label="Main navigation">
 <a class="brand" href="#top" aria-label="PolyWhaleRadar home"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0c1c20"/><circle cx="32" cy="32" r="20" fill="none" stroke="#22d3ee" stroke-opacity=".45" stroke-width="2.5"/><circle cx="32" cy="32" r="11" fill="none" stroke="#34d399" stroke-width="2.5"/><path d="M32 32 47 17" stroke="#6ee7b7" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="#6ee7b7"/><circle cx="20" cy="41" r="3" fill="#22d3ee"/></svg><div>PolyWhale<span>Radar</span></div></a>
-<div class="navlinks"><a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a></div>
+<div class="navlinks"><a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="#pricing">Pricing</a><a href="#guides">Guides</a><a href="#faq">FAQ</a></div>
+<details class="nav-menu"><summary>Menu</summary><div class="nav-menu-panel"><a href="#features">Features</a><a href="#how-it-works">How it works</a><a href="#pricing">Pricing</a><a href="#guides">Guides</a><a href="#faq">FAQ</a><a href="/polymarket-whale-tracker/">Whale tracker</a><a href="/polymarket-telegram-alert-bot/">Telegram bot</a><a href="/polymarket-smart-money-leaderboard/">Leaderboard</a><a href="/guides/how-to-track-polymarket-whales/">How to track whales</a><a href="/compare/polymarket-whale-trackers/">Compare trackers</a></div></details>
 <a class="btn primary small" href="https://t.me/PolyWhaleRadarHQBot" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.8 3.2a1.3 1.3 0 0 0-1.4-.6L2.7 9.5c-1.3.5-1.3 2.3.1 2.7l4.6 1.4 1.8 5.6c.3 1 1.6 1.2 2.3.5l2.7-2.6 4.4 3.3c1 .7 2.3.2 2.5-1L22 4.3c0-.4-.1-.8-.2-1.1ZM8.4 12.8l9.8-6.3-7.5 8-.3 3.3-1-3  -1-2Z"/></svg>Open Telegram</a>
 </nav>
 </header>
@@ -331,6 +133,19 @@ html,body{max-width:100%;overflow-x:clip}
 </ul>
 </div></div></section>
 
+
+<section class="section" id="guides"><div class="wrap">
+<div class="heading"><div class="eyebrow">Guides and comparisons</div><h2>Learn how Polymarket whale tracking works</h2><p>Read the product pages, the step-by-step tracking guide, and a fair comparison of common whale-tracking approaches.</p></div>
+<div class="resource-grid">
+<article class="resource-card"><h3>Polymarket whale tracker</h3><p>See how real-time whale tracking works with Polymarket Data API v2, custom USD thresholds, and public wallet watching.</p><a href="/polymarket-whale-tracker/">Open the whale tracker page →</a></article>
+<article class="resource-card"><h3>Telegram alert bot</h3><p>Walk through the Telegram-native workflow, commands, and Free vs Pro plans without a separate dashboard.</p><a href="/polymarket-telegram-alert-bot/">Open the Telegram bot page →</a></article>
+<article class="resource-card"><h3>Smart money leaderboard</h3><p>Use the Top 25 Monthly Smart Money Leaderboard to discover public wallets worth reviewing.</p><a href="/polymarket-smart-money-leaderboard/">Open the leaderboard page →</a></article>
+<article class="resource-card"><h3>How to track Polymarket whales</h3><p>Find public wallet addresses, set sensible thresholds, read trade side and implied odds, and review the risks.</p><a href="/guides/how-to-track-polymarket-whales/">Read the tracking guide →</a></article>
+<article class="resource-card"><h3>Compare whale trackers</h3><p>Compare Polymarket native activity views, web dashboards, and Telegram alert bots, including PolyWhaleRadar.</p><a href="/compare/polymarket-whale-trackers/">Open the comparison →</a></article>
+<article class="resource-card"><h3>Free public channel</h3><p>Follow 4-minute delayed $25K+ whale alerts on the free public Telegram channel.</p><a href="https://t.me/PolyWhaleRadarAlerts" target="_blank" rel="noopener noreferrer">Open @PolyWhaleRadarAlerts ↗</a></article>
+</div>
+</div></section>
+
 <section class="section faq" id="faq"><div class="wrap">
 <div class="heading"><div class="eyebrow">FAQ</div><h2>Questions, answered</h2></div>
 <div class="faq-list">
@@ -349,24 +164,10 @@ html,body{max-width:100%;overflow-x:clip}
 </main>
 
 <footer><div class="wrap">
-<div class="footer-top"><a class="brand" href="#top"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0c1c20"/><circle cx="32" cy="32" r="20" fill="none" stroke="#22d3ee" stroke-opacity=".45" stroke-width="2.5"/><circle cx="32" cy="32" r="11" fill="none" stroke="#34d399" stroke-width="2.5"/><path d="M32 32 47 17" stroke="#6ee7b7" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="#6ee7b7"/><circle cx="20" cy="41" r="3" fill="#22d3ee"/></svg><div>PolyWhale<span>Radar</span></div></a><div class="footer-links"><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="https://t.me/PolyWhaleRadarHQBot" target="_blank" rel="noopener noreferrer">Telegram bot ↗</a><a href="https://t.me/PolyWhaleRadarAlerts" target="_blank" rel="noopener noreferrer">Public channel ↗</a></div></div>
+<div class="footer-top"><a class="brand" href="/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0c1c20"/><circle cx="32" cy="32" r="20" fill="none" stroke="#22d3ee" stroke-opacity=".45" stroke-width="2.5"/><circle cx="32" cy="32" r="11" fill="none" stroke="#34d399" stroke-width="2.5"/><path d="M32 32 47 17" stroke="#6ee7b7" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="#6ee7b7"/><circle cx="20" cy="41" r="3" fill="#22d3ee"/></svg><div>PolyWhale<span>Radar</span></div></a><div class="footer-links"><a href="#features">Features</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="/polymarket-whale-tracker/">Whale tracker</a><a href="/polymarket-telegram-alert-bot/">Telegram bot</a><a href="/polymarket-smart-money-leaderboard/">Leaderboard</a><a href="/guides/how-to-track-polymarket-whales/">How to track whales</a><a href="/compare/polymarket-whale-trackers/">Compare trackers</a><a href="https://t.me/PolyWhaleRadarHQBot" target="_blank" rel="noopener noreferrer">Telegram bot ↗</a><a href="https://t.me/PolyWhaleRadarAlerts" target="_blank" rel="noopener noreferrer">Public channel ↗</a></div></div>
 <p><strong>Disclaimer:</strong> PolyWhaleRadar provides informational content and market data analytics only. Nothing on this website or in the bot constitutes financial or investment advice, or a recommendation to buy or sell any asset or market outcome. Prediction markets involve risk, including loss of funds. PolyWhaleRadar is an independent service and is not affiliated with, endorsed by, or sponsored by Polymarket or Telegram.</p>
 <p class="copy">© 2026 PolyWhaleRadar.</p>
 </div></footer>
-<script>
-document.querySelectorAll('.faq-q').forEach(function(button){
-  button.addEventListener('click',function(){
-    var expanded=button.getAttribute('aria-expanded')==='true';
-    document.querySelectorAll('.faq-q').forEach(function(other){
-      other.setAttribute('aria-expanded','false');
-      document.getElementById(other.getAttribute('aria-controls')).hidden=true;
-    });
-    if(!expanded){
-      button.setAttribute('aria-expanded','true');
-      document.getElementById(button.getAttribute('aria-controls')).hidden=false;
-    }
-  });
-});
-</script>
+<script src="/assets/site.js"></script>
 </body>
 </html>
