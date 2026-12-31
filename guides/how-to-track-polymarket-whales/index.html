@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to Track Polymarket Whales — Step-by-Step Guide | PolyWhaleRadar</title>
+<meta name="description" content="Learn how to track Polymarket whales: find public wallet addresses, set trade-size thresholds, read buy or sell side and implied odds, and avoid blind copy-trading.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#070c11">
+<link rel="canonical" href="https://polywhaleradar.com/guides/how-to-track-polymarket-whales/">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="describedby" href="https://polywhaleradar.com/llms.txt">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PolyWhaleRadar">
+<meta property="og:title" content="How to Track Polymarket Whales">
+<meta property="og:description" content="A practical guide to public wallet addresses, USD thresholds, reading trade alerts, and the risks of copying whale trades.">
+<meta property="og:url" content="https://polywhaleradar.com/guides/how-to-track-polymarket-whales/">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="How to Track Polymarket Whales | PolyWhaleRadar">
+<meta name="twitter:description" content="Find public Polymarket wallets, set sensible thresholds, read alerts carefully, and remember that past performance does not predict future results.">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://polywhaleradar.com/guides/how-to-track-polymarket-whales/#webpage","url":"https://polywhaleradar.com/guides/how-to-track-polymarket-whales/","name":"How to track Polymarket whales, step by step.","headline":"How to track Polymarket whales, step by step.","description":"Learn how to track Polymarket whales: find public wallet addresses, set trade-size thresholds, read buy or sell side and implied odds, and avoid blind copy-trading.","inLanguage":"en","isPartOf":{"@type":"WebSite","name":"PolyWhaleRadar","url":"https://polywhaleradar.com/"},"publisher":{"@type":"Organization","name":"PolyWhaleRadar","url":"https://polywhaleradar.com/","logo":"https://polywhaleradar.com/favicon.svg"},"datePublished":"2026-12-31","dateModified":"2026-12-31","author":{"@type":"Organization","name":"PolyWhaleRadar","url":"https://polywhaleradar.com/"},"mainEntityOfPage":"https://polywhaleradar.com/guides/how-to-track-polymarket-whales/"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://polywhaleradar.com/"},{"@type":"ListItem","position":2,"name":"How to track Polymarket whales","item":"https://polywhaleradar.com/guides/how-to-track-polymarket-whales/"}]},{"@type":"FAQPage","@id":"https://polywhaleradar.com/guides/how-to-track-polymarket-whales/#faq","url":"https://polywhaleradar.com/guides/how-to-track-polymarket-whales/#faq","mainEntity":[{"@type":"Question","name":"Where do I find a public Polymarket wallet address?","acceptedAnswer":{"@type":"Answer","text":"Open a trader from a market's public activity or profile on Polymarket and copy the public 0x address. You can also send /top in @PolyWhaleRadarHQBot to review the Top 25 Monthly Smart Money Leaderboard."}},{"@type":"Question","name":"What threshold should I start with?","acceptedAnswer":{"@type":"Answer","text":"PolyWhaleRadar uses a default alert threshold of $10,000 USD. Start there or higher if you only want larger trades. Lower thresholds create more alerts and more noise."}},{"@type":"Question","name":"What do buy or sell side and implied odds mean?","acceptedAnswer":{"@type":"Answer","text":"The side tells you whether the wallet bought or sold an outcome. The price, often shown in cents, is the implied probability at the time of the trade. A buy at 62 cents means the market priced that outcome near 62%."}},{"@type":"Question","name":"Is it safe to copy whale trades?","acceptedAnswer":{"@type":"Answer","text":"Blindly copying whales is risky. You may see a trade after the price has moved, you may not know the trader's full position or hedge, and past performance does not predict future results."}}]}]}</script>
+<link rel="stylesheet" href="/assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+<nav class="wrap nav" aria-label="Main navigation">
+<a class="brand" href="/" aria-label="PolyWhaleRadar home"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0c1c20"/><circle cx="32" cy="32" r="20" fill="none" stroke="#22d3ee" stroke-opacity=".45" stroke-width="2.5"/><circle cx="32" cy="32" r="11" fill="none" stroke="#34d399" stroke-width="2.5"/><path d="M32 32 47 17" stroke="#6ee7b7" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="#6ee7b7"/><circle cx="20" cy="41" r="3" fill="#22d3ee"/></svg><div>PolyWhale<span>Radar</span></div></a>
+<div class="navlinks compact"><a href="/">Home</a><a href="/polymarket-whale-tracker/">Whale tracker</a><a href="/polymarket-telegram-alert-bot/">Telegram bot</a><a href="/polymarket-smart-money-leaderboard/">Leaderboard</a><a href="/guides/how-to-track-polymarket-whales/">Guide</a><a href="/compare/polymarket-whale-trackers/">Compare</a></div>
+<details class="nav-menu"><summary>Menu</summary><div class="nav-menu-panel"><a href="/">Home</a><a href="/polymarket-whale-tracker/">Whale tracker</a><a href="/polymarket-telegram-alert-bot/">Telegram bot</a><a href="/polymarket-smart-money-leaderboard/">Leaderboard</a><a href="/guides/how-to-track-polymarket-whales/">Guide</a><a href="/compare/polymarket-whale-trackers/">Compare</a></div></details>
+<a class="btn primary small" href="https://t.me/PolyWhaleRadarHQBot" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.8 3.2a1.3 1.3 0 0 0-1.4-.6L2.7 9.5c-1.3.5-1.3 2.3.1 2.7l4.6 1.4 1.8 5.6c.3 1 1.6 1.2 2.3.5l2.7-2.6 4.4 3.3c1 .7 2.3.2 2.5-1L22 4.3c0-.4-.1-.8-.2-1.1ZM8.4 12.8l9.8-6.3-7.5 8-.3 3.3-1-3  -1-2Z"/></svg>Open Telegram</a>
+</nav>
+</header>
+<main id="main">
+<div class="page-hero">
+<div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span aria-hidden="true">/</span><span>How to track Polymarket whales</span></nav>
+<div class="eyebrow pill"><span class="dot"></span>Educational guide</div>
+<h1>How to track Polymarket whales, step by step.</h1>
+<p class="lead">This guide explains how to track Polymarket whales using public wallet addresses, sensible trade-size thresholds, and careful reading of buy or sell alerts. It is educational. It is not a strategy for copying other traders.</p>
+<div class="actions"><a class="btn primary" href="https://t.me/PolyWhaleRadarHQBot" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.8 3.2a1.3 1.3 0 0 0-1.4-.6L2.7 9.5c-1.3.5-1.3 2.3.1 2.7l4.6 1.4 1.8 5.6c.3 1 1.6 1.2 2.3.5l2.7-2.6 4.4 3.3c1 .7 2.3.2 2.5-1L22 4.3c0-.4-.1-.8-.2-1.1ZM8.4 12.8l9.8-6.3-7.5 8-.3 3.3-1-3  -1-2Z"/></svg>Start free on Telegram</a><a class="btn secondary" href="https://t.me/PolyWhaleRadarAlerts" target="_blank" rel="noopener noreferrer">Free public channel</a></div>
+</div>
+</div>
+<section class="section" style="padding-top:24px"><div class="wrap article">
+<p class="disclaimer-banner"><strong>Read-only public market data. Not financial advice.</strong> PolyWhaleRadar never connects to your Polymarket account, never asks for private keys or seed phrases, and never holds funds.</p>
+
+<h2>Step 1: Decide what you want to track</h2>
+<p>Whale tracking can mean two different things:</p>
+<ul>
+<li><strong>Large trades:</strong> any public trade above a USD size you choose.</li>
+<li><strong>Specific wallets:</strong> public addresses you already want to follow.</li>
+</ul>
+<p>Most people need both. Large-trade alerts surface unusual activity. Wallet alerts tell you when a chosen public address trades. PolyWhaleRadar supports both on Pro, with a default threshold of $10,000 USD.</p>
+
+<h2>Step 2: Find public wallet addresses</h2>
+<p>Polymarket activity is public. You can find a trader's public wallet without logging into anyone else's account:</p>
+<ol>
+<li>Open a market on Polymarket and review recent trades or holders.</li>
+<li>Open the trader's public profile and copy the <code>0x</code> wallet address.</li>
+<li>Or send <code>/top</code> in <a href="https://t.me/PolyWhaleRadarHQBot" target="_blank" rel="noopener noreferrer">@PolyWhaleRadarHQBot</a> to review the Top 25 Monthly Smart Money Leaderboard.</li>
+</ol>
+<p>Only use public addresses. Never ask anyone for a private key or seed phrase, and never paste your own. PolyWhaleRadar does not need them.</p>
+
+<h2>Step 3: Set a sensible trade-size threshold</h2>
+<p>A threshold is a noise filter. If it is too low, every modest trade becomes an alert. If it is too high, you only see the largest prints.</p>
+<ul>
+<li>PolyWhaleRadar's default alert threshold is <strong>$10,000 USD</strong>.</li>
+<li>On Pro, send <code>/threshold</code> to change it.</li>
+<li>The free public channel <a href="https://t.me/PolyWhaleRadarAlerts" target="_blank" rel="noopener noreferrer">@PolyWhaleRadarAlerts</a> uses a separate rule: 4-minute delayed $25K+ alerts.</li>
+</ul>
+<p>Start with the default, watch how many messages you actually read, then raise or lower the number. The right threshold is the one you can review without ignoring the chat.</p>
+
+<h2>Step 4: Read buy or sell side and implied odds</h2>
+<p>A useful whale alert has more than a dollar amount. Read these fields together:</p>
+<ul>
+<li><strong>Market:</strong> the question being traded.</li>
+<li><strong>Outcome:</strong> Yes, No, or another listed result.</li>
+<li><strong>Side:</strong> whether the wallet bought or sold.</li>
+<li><strong>Trade size:</strong> the USD amount of the public trade.</li>
+<li><strong>Implied odds:</strong> the trade price, often shown in cents. 62.0¢ means the market priced that outcome near 62% at that moment.</li>
+<li><strong>Wallet:</strong> the public address, plus a label if you added one.</li>
+</ul>
+<p>A $25,000 buy of Yes at 62¢ is not the same as a $25,000 sell of Yes at 62¢. Size without side and price is incomplete.</p>
+
+<h2>Step 5: Watch a wallet without handing over access</h2>
+<ol>
+<li>Open the bot and send <code>/start</code>.</li>
+<li>Send <code>/watch 0xAddress Label</code>.</li>
+<li>Send <code>/list</code> to confirm the wallet is on your list.</li>
+<li>Use <code>/pause</code> and <code>/resume</code> if you need quiet hours.</li>
+</ol>
+<p>Free includes 1 custom watched wallet. Pro includes up to 30. The full command list is on the <a href="/polymarket-telegram-alert-bot/">Telegram alert bot</a> page.</p>
+
+<h2>Step 6: Treat alerts as information, not instructions</h2>
+<p>Blindly copying whales is risky for several reasons:</p>
+<ul>
+<li>You may see the trade after the price has already moved.</li>
+<li>You usually cannot see the trader's full book, hedges, or later exits.</li>
+<li>A wallet can be large and still be wrong.</li>
+<li>Past performance does not predict future results.</li>
+<li>Prediction markets involve risk, including loss of funds.</li>
+</ul>
+<p>Use whale tracking to notice public activity and ask better questions. Make every trading decision yourself. PolyWhaleRadar does not execute trades or auto-copy wallets.</p>
+<div class="note">Read-only public market data. Not financial advice. PolyWhaleRadar is an independent service and is not affiliated with Polymarket.</div>
+
+<section class="page-faq" id="faq">
+<div class="heading" style="margin-left:0;text-align:left"><div class="eyebrow">FAQ</div><h2>Questions, answered</h2></div>
+<div class="faq-list">
+<div class="faq-item"><h3><button class="faq-q" id="gd-q-0" aria-expanded="true" aria-controls="gd-a-0">Where do I find a public Polymarket wallet address?</button></h3><div class="faq-panel" id="gd-a-0" role="region" aria-labelledby="gd-q-0">Open a trader from a market's public activity or profile on Polymarket and copy the public 0x address. You can also send /top in @PolyWhaleRadarHQBot to review the Top 25 Monthly Smart Money Leaderboard.</div></div>
+<div class="faq-item"><h3><button class="faq-q" id="gd-q-1" aria-expanded="false" aria-controls="gd-a-1">What threshold should I start with?</button></h3><div class="faq-panel" id="gd-a-1" role="region" aria-labelledby="gd-q-1" hidden>PolyWhaleRadar uses a default alert threshold of $10,000 USD. Start there or higher if you only want larger trades. Lower thresholds create more alerts and more noise.</div></div>
+<div class="faq-item"><h3><button class="faq-q" id="gd-q-2" aria-expanded="false" aria-controls="gd-a-2">What do buy or sell side and implied odds mean?</button></h3><div class="faq-panel" id="gd-a-2" role="region" aria-labelledby="gd-q-2" hidden>The side tells you whether the wallet bought or sold an outcome. The price, often shown in cents, is the implied probability at the time of the trade. A buy at 62 cents means the market priced that outcome near 62%.</div></div>
+<div class="faq-item"><h3><button class="faq-q" id="gd-q-3" aria-expanded="false" aria-controls="gd-a-3">Is it safe to copy whale trades?</button></h3><div class="faq-panel" id="gd-a-3" role="region" aria-labelledby="gd-q-3" hidden>Blindly copying whales is risky. You may see a trade after the price has moved, you may not know the trader's full position or hedge, and past performance does not predict future results.</div></div>
+</div>
+</section>
+<h2>Related pages</h2>
+<div class="related"><a href="/polymarket-whale-tracker/"><strong>Polymarket whale tracker</strong><span>See how PolyWhaleRadar applies thresholds and wallet watching.</span></a><a href="/polymarket-smart-money-leaderboard/"><strong>Smart money leaderboard</strong><span>Use /top as one source of public wallets to review.</span></a><a href="/polymarket-telegram-alert-bot/"><strong>Telegram alert bot</strong><span>Follow the exact command workflow after you pick a wallet.</span></a><a href="/compare/polymarket-whale-trackers/"><strong>Compare whale trackers</strong><span>Choose between native activity views, dashboards, and Telegram alerts.</span></a></div>
+</div></section>
+<div class="wrap"><section class="final page-cta"><h2>Put Polymarket whales on your radar.</h2><p>Start with the free plan, or follow delayed $25K+ alerts on the public channel.</p><a class="btn primary" href="https://t.me/PolyWhaleRadarHQBot" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M21.8 3.2a1.3 1.3 0 0 0-1.4-.6L2.7 9.5c-1.3.5-1.3 2.3.1 2.7l4.6 1.4 1.8 5.6c.3 1 1.6 1.2 2.3.5l2.7-2.6 4.4 3.3c1 .7 2.3.2 2.5-1L22 4.3c0-.4-.1-.8-.2-1.1ZM8.4 12.8l9.8-6.3-7.5 8-.3 3.3-1-3  -1-2Z"/></svg>Open PolyWhaleRadar on Telegram</a><span class="handle">@PolyWhaleRadarHQBot</span></section></div>
+</main>
+<footer><div class="wrap">
+<div class="footer-top"><a class="brand" href="/"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#0c1c20"/><circle cx="32" cy="32" r="20" fill="none" stroke="#22d3ee" stroke-opacity=".45" stroke-width="2.5"/><circle cx="32" cy="32" r="11" fill="none" stroke="#34d399" stroke-width="2.5"/><path d="M32 32 47 17" stroke="#6ee7b7" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="#6ee7b7"/><circle cx="20" cy="41" r="3" fill="#22d3ee"/></svg><div>PolyWhale<span>Radar</span></div></a><div class="footer-links"><a href="/">Home</a><a href="/polymarket-whale-tracker/">Whale tracker</a><a href="/polymarket-telegram-alert-bot/">Telegram bot</a><a href="/polymarket-smart-money-leaderboard/">Leaderboard</a><a href="/guides/how-to-track-polymarket-whales/">How to track whales</a><a href="/compare/polymarket-whale-trackers/">Compare trackers</a><a href="https://t.me/PolyWhaleRadarHQBot" target="_blank" rel="noopener noreferrer">Telegram bot ↗</a><a href="https://t.me/PolyWhaleRadarAlerts" target="_blank" rel="noopener noreferrer">Public channel ↗</a></div></div>
+<p><strong>Disclaimer:</strong> PolyWhaleRadar provides informational content and market data analytics only. Nothing on this website or in the bot constitutes financial or investment advice, or a recommendation to buy or sell any asset or market outcome. Prediction markets involve risk, including loss of funds. PolyWhaleRadar is an independent service and is not affiliated with, endorsed by, or sponsored by Polymarket or Telegram. Read-only public market data. Not financial advice.</p>
+<p class="copy">© 2026 PolyWhaleRadar.</p>
+</div></footer>
+<script src="/assets/site.js"></script>
+</body>
+</html>

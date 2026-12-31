@@ -1,8 +1,21 @@
 # PolyWhaleRadar
 
-English landing page for [PolyWhaleRadar](https://polywhaleradar.com/), a Telegram bot that tracks Polymarket whale trades and smart-money wallets.
+English landing page and SEO/GEO pages for [PolyWhaleRadar](https://polywhaleradar.com/), a Telegram bot that tracks Polymarket whale trades and smart-money wallets.
 
-The live site is a static page: `index.html`, `404.html`, `favicon.svg`, `robots.txt`, and `sitemap.xml`. There is no build step.
+The live site is static. There is no build step. GitHub Pages serves the repository root, including:
+
+- `index.html`
+- `404.html`
+- `favicon.svg`
+- `robots.txt`
+- `sitemap.xml`
+- `llms.txt`
+- `assets/site.css` and `assets/site.js`
+- `/polymarket-whale-tracker/`
+- `/polymarket-telegram-alert-bot/`
+- `/polymarket-smart-money-leaderboard/`
+- `/guides/how-to-track-polymarket-whales/`
+- `/compare/polymarket-whale-trackers/`
 
 ## Links
 
