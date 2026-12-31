@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://itwangzi.github.io/polywhaleradar/sitemap.xml
+Sitemap: https://polywhaleradar.com/sitemap.xml
